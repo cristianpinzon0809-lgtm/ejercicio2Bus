@@ -1,0 +1,17 @@
+{
+    "name": "andres/ejercicio2bus-poo",
+    "description": "ejercicio Bus POO",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Andres\\Ejercicio2busPoo\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "cristian pinzon",
+            "email": "cristianpinzon0809@gmail.com"
+        }
+    ],
+    "require": {}
+}
